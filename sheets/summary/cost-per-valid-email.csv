@@ -1,0 +1,7 @@
+tool,cost_per_search,overall_accuracy,effective_cost_per_valid_email,verdict
+Tomba.io,$0.039,80.3%,$0.039,Best Value
+Findmail,$0.049,75.1%,$0.065,Good
+Anymailfinder,$0.049,77.5%,$0.063,Good
+GetProspect,$0.049,61.9%,$0.079,Average
+Snov.io,$0.039,20.1%,$0.194,Poor
+Hunter.io,$0.098,37.6%,$0.261,Expensive

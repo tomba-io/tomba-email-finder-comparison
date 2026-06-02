@@ -1,0 +1,9 @@
+parameter,details
+Input Data,2500 business contacts (names + company domains)
+Test Methods,Two separate tests: Website Domain Search + Company Name Search
+Total Searches,5000 per tool (2500 x 2 methods)
+Tools Tested,9
+Validation,All results verified for deliverability
+Manual Edits,None — raw exports only
+Date,February 2026
+Source,https://tomba.io/blog/best-email-finder-in-2026

@@ -1,0 +1,10 @@
+rank,email_finder,valid_emails,accuracy_rate,vs_tomba
+1,Tomba.io,2026,81.0%,—
+2,Anymailfinder,1918,76.7%,-5.3%
+3,Findmail,1880,75.2%,-7.2%
+4,GetProspect,1483,59.3%,-26.8%
+5,VoilaNorbert,1051,42.0%,-48.1%
+6,Skrapp.io,1001,40.0%,-50.6%
+7,Snov.io,988,39.5%,-51.2%
+8,Hunter.io,887,35.5%,-56.2%
+9,Prospeo.io,824,33.0%,-59.3%
